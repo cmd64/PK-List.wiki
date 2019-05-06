@@ -14,11 +14,11 @@
 </ol>
 </li><li><b>Choose a Destination</b> penceresinde 
 <ol>
-<li><b>Destination SQL Server Native Client 11.0</b> seçin.
+<li><b>Destination: SQL Server Native Client 11.0</b> seçin.
 </li><li><b>Authentication</b> kısmından kullandığınız kimlik yönetimini seçin genellikle <b>Use Windows Authentication</b> kullanılır. </li><li><b>Database</b> bölümünden oluşturduğunuz veritabanını seçin (Listede gözükmüyorsa <b>Refresh</b> butonuna tıklayın). 
 </li><li><b>Next</b> butonuna tıklayın.</li>
 </ol>
-</li><li><b>Specify Table Copy or Query</b> penceresinden <b>Copyy data from one or more tables or views</b> seçin <b>Next</b> tıklayın.
+</li><li><b>Specify Table Copy or Query</b> penceresinden <b>Copy data from one or more tables or views</b> seçin <b>Next</b> tıklayın.
 </li><li><b>Select Source Tables and Views</b> penceresinden <b>Destination</b> bölümüne <b>[dbo].[pk_list]</b> tablo adını yazın <b>Edit Mappings...</b> butonuna tıklayın.
 <ol>
 <li><b>Column Mappings</b> penceresinden <b>Source</b> ve <b>Destination</b> bölümlerini doldurun. <b>Source</b> bölümü Excel tablo başlık adları <b>Destination</b> bölümü SQL tablosundaki kolon adlarıdır.
